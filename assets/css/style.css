@@ -1,3 +1,4 @@
+/* ==== GLOBAL ==== */
 body {
   font-family: 'Poppins', sans-serif;
   margin: 0;
@@ -9,14 +10,135 @@ body {
   color: #001f3f;
 }
 
+.text-ivory {
+  color: #f8f7f4;
+}
+
+.bg-ivory {
+  background-color: #f8f7f4;
+}
+
+html {
+  scroll-padding-top: 80px; /* biar scroll gak ketutup navbar */
+}
+
+/* ==== NAVBAR ==== */
+.navbar {
+  background: #001f3f; /* navy */
+  padding: 12px 0;
+  transition: 0.3s;
+  z-index: 1000;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  margin-left: 50px;
+}
+
+.logo-img {
+  height: 35px;
+}
+
+.logo-text {
+  color: #f8f7f4;
+  font-weight: 600;
+  font-size: 1.1rem;
+  margin-left: 10px;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+}
+
+.menu a {
+  color: #f8f7f4;
+  margin: 0 15px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.menu a:hover,
+.menu a.active {
+  color: #c9a45c;
+}
+
+.btn-appointment {
+  background-color: transparent;
+  color: #fff;
+  border: 2px solid #fff;
+  border-radius: 25px;
+  padding: 8px 18px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn-appointment:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #fff;
+}
+
+/* ==== HERO SECTION ==== */
+.hero-section {
+  position: relative;
+  background: url('../img/foto3.jpg') center/cover no-repeat;
+  height: 100vh;
+  color: white;
+  overflow: hidden; /* biar overlay tidak bocor */
+}
+
+.hero-section .overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 10, 25, 0.7);
+  z-index: 1;
+}
+
+.hero-section .content {
+  position: relative;
+  z-index: 2;
+  max-width: 100%;
+  text-align: center;
+}
+
+.hero-section h1 {
+  font-size: 3rem;
+}
+
+.badge-highlight {
+  background-color: #c9a45c;
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+/* Tombol Lihat Portofolio */
+.btn-portfolio {
+  background-color: transparent; 
+  color: #fff;                  
+  border: 2px solid #fff;      
+  border-radius: 25px;
+  padding: 8px 18px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn-portfolio:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #fff;
+}
+
+/* ==== ABOUT ==== */
 .about {
-  min-height: 70vh; /* biar satu layar penuh */
+  min-height: 70vh;
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 80px 0; 
+  padding: 80px 0;
   position: relative;
-  padding-top: 100px;  
+  padding-top: 100px;
   margin-top: -100px;
 }
 
@@ -39,118 +161,11 @@ body {
   box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
 }
 
-.text-ivory {
-  color: #f8f7f4;
-}
-
-.bg-ivory {
-  background-color: #f8f7f4;
-}
-
-/* NAVBAR */
-.navbar {
-  background: #001f3f; /* navy */
-  padding: 12px 0;
-  transition: 0.3s;
-}
-
-.logo {
-  display: flex;
-  align-items: center;
-  margin-left: 50px; /* geser logo dan teks ke kanan */
-}
-
-.logo-img {
-  height: 35px;
-}
-
-.logo-text {
-  color: #f8f7f4;
-  font-weight: 600;
-  font-size: 1.1rem;
-  margin-left: 10px;
-}
-
-.nav-right {
-  display: flex;
-  align-items: center;
-}
-
-
-.menu a {
-  color: #f8f7f4;
-  margin: 0 15px;
-  font-weight: 500;
-  text-decoration: none;
-  transition: 0.3s;
-}
-
-.menu a:hover,
-.menu a.active {
-  color: #c9a45c;
-}
-
-/* Tombol Lihat Portofolio: transparan dengan border putih */
-.btn-portfolio {
-  background-color: transparent; 
-  color: #fff;                  
-  border: 2px solid #fff;      
-  border-radius: 25px;
-  padding: 8px 18px;
-  font-weight: 600;
-  transition: 0.3s;
-}
-
-/* Hover: background putih transparan, teks tetap putih atau bisa invert */
-.btn-portfolio:hover {
-  background-color: rgba(255, 255, 255, 0.1); /* sedikit putih saat hover */
-  color: #fff;
-}
-
-
-/* HERO */
-.hero-section {
-  background: url('../img/foto3.jpg') center/cover no-repeat;
-  height: 100vh;
-  color: white;
-}
-
-.hero-section::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: rgba(0, 0, 0, 0.25); 
-  z-index: 1;
-}
-
-.hero-section .overlay {
-  position: absolute;
-  inset: 0;
-  background: rgba(0, 10, 25, 0.7);
-}
-
-.hero-section .content {
-  position: relative;
-  z-index: 2;
-  max-width: 100%; 
-  white-space: nowrap; 
-}
-
-.hero-section h1 {
-  font-size: 3rem; 
-}
-
-.badge-highlight {
-  background-color: #c9a45c;
-  padding: 8px 15px;
-  border-radius: 20px;
-  font-weight: 600;
-}
-
-/* PORTFOLIO */
+/* ==== PORTFOLIO NAVLINK ==== */
 .portfolio-section {
-  background: url('assets/img/bg-portfolio.jpg') center/cover fixed;
   position: relative;
+  background: url('assets/img/bg-portfolio.jpg') center/cover fixed;
+  color: rgb(255, 255, 255);
 }
 
 .overlay-dark {
@@ -183,49 +198,123 @@ body {
   font-weight: 600;
 }
 
+/* ==== CHART ==== */
+.chart-container {
+  width: 70%;
+  max-width: 400px;
+  height: 300px;
+  margin: 50px auto 0;
+  position: relative;
+}
 
-/*  FOOTER  */
+/* ==== FOOTER ==== */
 .footer {
   background-color: #001f3f;
   color: #f8f7f4;
   font-size: 0.9rem;
-}
-#contact h2 {
-  margin-top: 20px;
+  text-align: center;
 }
 
-#portfolio {
-  padding-top: 40px; 
-}
-
-
-/* BIAR TULISANNYA GERAK */
+/* ==== ANIMASI ==== */
 #hero-text {
   opacity: 0;
-  transform: translateX(-50px); 
+  transform: translateX(-50px);
   transition: all 1s ease;
 }
 
 #hero-text.slide-in {
   opacity: 1;
-  transform: translateX(0); 
+  transform: translateX(0);
 }
 
-/* biar scroll nya gk kebablasan */
-html {
-  scroll-padding-top: 80px; 
+/* ==== RESPONSIVE FIX ==== */
+@media (max-width: 992px) {
+  .hero-section {
+    height: auto !important;
+    padding: 100px 20px !important;
+    background-attachment: scroll !important;
+    overflow: hidden;
+  }
+
+  .hero-section .content {
+    white-space: normal !important;
+    padding: 20px;
+  }
+
+  .hero-section h1 {
+    font-size: 2rem !important;
+  }
+
+  .hero-section p {
+    font-size: 1rem !important;
+  }
+
+  .btn-portfolio {
+    display: block;
+    width: fit-content;
+    margin: 8px auto !important;
+  }
+
+  .about {
+    padding: 60px 20px !important;
+    margin-top: 0;
+  }
+
+  .profile-img {
+    width: 150px !important;
+    height: 150px !important;
+    margin-bottom: 20px;
+  }
+
+  .chart-container {
+    width: 90% !important;
+    max-width: 350px !important;
+    margin: 20px auto !important;
+  }
 }
 
-.chart-container {
-  width: 70%;                /* Lebar chart */
-  max-width: 400px;          /* Batas maksimal biar gak terlalu besar */
-  height: 300px;             /* Tinggi chart */
-  margin: 50px auto 0;       /* Tengah */
-  position: relative;
+@media (max-width: 576px) {
+  .hero-section h1 {
+    font-size: 1.7rem !important;
+  }
+
+  .btn-portfolio {
+    display: block;
+    margin: 10px auto;
+  }
+
+  .about-card {
+    padding: 20px;
+  }
 }
 
 
-
-
-
-
+/* Skills Bars Style */
+.skill-bar {
+  margin: 15px 0;
+}
+.skill-info {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 5px;
+  color: #333;
+  font-weight: 500;
+}
+.bar-container {
+  width: 100%;
+  background: #f0f0f0;
+  border-radius: 10px;
+  overflow: hidden;
+  height: 25px;
+}
+.bar {
+  height: 25px;
+  border-radius: 10px;
+  transition: width 2s ease-in-out;
+  text-align: right;
+  padding-right: 15px;
+  color: white;
+  font-weight: bold;
+  line-height: 25px;
+  font-size: 14px;
+}
